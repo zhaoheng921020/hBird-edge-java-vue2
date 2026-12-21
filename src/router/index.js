@@ -22,13 +22,6 @@ export const constantRoutes = [
     path: '/404',
     component: () => import('@/views/404'),
     hidden: true
-  },
-  {
-    // ICE 算法服务调用测试页（临时，免登录，联调完成后删除此路由与 src/views/ceshi）
-    path: '/ice',
-    name: 'ice-ceshi',
-    component: () => import('@/views/ceshi/index'),
-    hidden: true
   }
 ]
 

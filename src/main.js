@@ -1,10 +1,8 @@
 /* eslint-disable no-extend-native */
 import Vue from 'vue'
 import VueCompositionAPI from '@vue/composition-api'
-import icePlugin from '@/utils/iceClient' // ICE 算法服务插件（this.$ice）
 
 Vue.use(VueCompositionAPI)
-Vue.use(icePlugin)
 
 import 'normalize.css/normalize.css' // A modern alternative to CSS resets
 
