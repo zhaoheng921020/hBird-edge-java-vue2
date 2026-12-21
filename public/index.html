@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="renderer" content="webkit" />
+  <meta name="force-rendering" content="webkit" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <link rel="icon" href="<%= BASE_URL %>favicon.ico" />
+  <title>
+    <%= webpackConfig.name %>
+  </title>
+
+  <script type="text/javascript" src="./js/jquery.js"></script>
+  <!-- Ice 运行时（浏览器全局构建，挂载 window.Ice；与 node_modules/ice 版本保持一致，勿删） -->
+  <script type="text/javascript" src="<%= BASE_URL %>static/ice/Ice.js"></script>
+  <!-- 百度地图 -->
+  <script type="text/javascript" src="https://api.map.baidu.com/api?v=3.0&ak=WPVhWEZXF9nhZI2pMwyu3C3unVqfWY2x"></script>
+  <!-- 高德 -->
+  <!-- 开发密钥 -->
+  <script type="text/javascript">
+    window._AMapSecurityConfig = {
+      securityJsCode: '3f54812946de8a86154cdad3175e9a6d' // 开发用的密钥，线上服务器配置可用api
+    }
+  </script>
+
+</head>
+
+<body class="scroll">
+  <div id="app"></div>
+</body>
+
+</html>

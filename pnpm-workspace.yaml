@@ -1,0 +1,9 @@
+allowBuilds:
+  '@vue-office/docx': true
+  core-js: true
+  core-js-pure: true
+  cpu-features: set this to true or false
+  es5-ext: true
+  ssh2: set this to true or false
+  vue-demi: true
+  yorkie: true

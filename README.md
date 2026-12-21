@@ -1,2 +1,2 @@
-# hBird-edge-java-vue2
-鸿鸟智能云
+# hBird-edge
+鸿鸟云盒

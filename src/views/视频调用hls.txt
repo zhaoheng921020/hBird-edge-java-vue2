@@ -1,0 +1,37 @@
+<template>
+  <video ref="videoEl" muted controls></video>
+</template>
+
+<script>
+import HlsPlayer from '@/utils/hls'
+
+export default {
+  data() {
+    return { hlsPlayer: null }
+  },
+  
+  mounted() {
+    // 假设已从接口获取到 m3u8 地址
+    const m3u8Url = 'http://your-server/live/stream.m3u8'
+    this.playVideo(m3u8Url)
+  },
+  
+  beforeDestroy() {
+    if (this.hlsPlayer) {
+      this.hlsPlayer.destroy()
+    }
+  },
+  
+  methods: {
+    playVideo(m3u8Url) {
+      const video = this.$refs.videoEl
+      if (!this.hlsPlayer) {
+        this.hlsPlayer = new HlsPlayer({
+          onParsed: () => console.log('播放成功')
+        })
+      }
+      this.hlsPlayer.play(m3u8Url, video)
+    }
+  }
+}
+</script>

@@ -1,0 +1,43 @@
+// sidebar
+.dark {
+  --menuText: #ffffff;
+  --menuActiveText: #409eff;
+  --subMenuActiveText: #ffffff;
+  --menuBg: #304156;
+  --menuHover: #263445;
+  --subMenuBg: #1f2d3d;
+  --subMenuHover: #001528;
+}
+
+.base {
+  --menuText: #9c0000; //导航字默认颜色
+  --menuActiveText: #409eff; //导航字选中颜色
+  --subMenuActiveText: #ffffff; //logo旁 项目标题文字
+  --menuBg: #fcfdfe;
+  --menuHover: #333;
+  --subMenuBg: #000;
+  --subMenuHover: #edf5f8;
+}
+
+$menuText: var(--menuText);
+$menuActiveText: var(--menuActiveText);
+$subMenuActiveText: var(--subMenuActiveText);
+
+$menuBg: var(--menuBg);
+$menuHover: var(--menuHover);
+
+$subMenuBg: var(--subMenuBg);
+$subMenuHover: var(--subMenuHover);
+
+$sideBarWidth: 200px; //导航宽度
+
+:export {
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  subMenuActiveText: $subMenuActiveText;
+  menuBg: $menuBg;
+  menuHover: $menuHover;
+  subMenuBg: $subMenuBg;
+  subMenuHover: $subMenuHover;
+  sideBarWidth: $sideBarWidth;
+}
